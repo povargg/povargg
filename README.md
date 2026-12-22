@@ -9,12 +9,12 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-mobile.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark.png">
-    <source media="(max-width: 600px)" type="image/webp" srcset="./assets/language-stats-onedark-mobile.webp">
-    <source type="image/webp" srcset="./assets/language-stats-onedark.webp">
-    <source media="(max-width: 600px)" srcset="./assets/language-stats-onedark-mobile.gif">
-    <img src="./assets/language-stats-onedark.gif" alt="Languages by bytes of code across four public repositories, 22 Dec 2026. Rust 57.97%, C++ 25.65%, JavaScript 4.27%, HTML 3.59%, CSS 2.82%, Lua 1.48%, Python 1.23%, GLSL 1.20%, PowerShell 1.00%, HLSL 0.27%, C# 0.24%, Shell 0.14%, C 0.08%, Batchfile 0.07%.">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-mobile-2026-12-22.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-2026-12-22.png">
+    <source media="(max-width: 600px)" type="image/webp" srcset="./assets/language-stats-onedark-mobile-2026-12-22.webp">
+    <source type="image/webp" srcset="./assets/language-stats-onedark-2026-12-22.webp">
+    <source media="(max-width: 600px)" srcset="./assets/language-stats-onedark-mobile-2026-12-22.gif">
+    <img src="./assets/language-stats-onedark-2026-12-22.gif" alt="Languages by bytes of code across four public repositories, 22 Dec 2026. Rust 57.97%, C++ 25.65%, JavaScript 4.27%, HTML 3.59%, CSS 2.82%, Lua 1.48%, Python 1.23%, GLSL 1.20%, PowerShell 1.00%, HLSL 0.27%, C# 0.24%, Shell 0.14%, C 0.08%, Batchfile 0.07%.">
   </picture>
 </p>
 
