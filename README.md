@@ -9,16 +9,16 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-mobile-2026-12-23.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-2026-12-23.png">
-    <source media="(max-width: 600px)" type="image/webp" srcset="./assets/language-stats-onedark-mobile-2026-12-23.webp">
-    <source type="image/webp" srcset="./assets/language-stats-onedark-2026-12-23.webp">
-    <source media="(max-width: 600px)" srcset="./assets/language-stats-onedark-mobile-2026-12-23.gif">
-    <img src="./assets/language-stats-onedark-2026-12-23.gif" alt="55,661 lines of code across four public repositories, 23 Dec 2026. Rust 64.60%, C++ 18.81%, CSS 5.01%, JavaScript 4.42%, HTML 1.95%, Lua 1.39%, GLSL 1.25%, Python 0.93%, PowerShell 0.77%, HLSL 0.24%, C# 0.24%, C 0.22%, Shell 0.12%, Batchfile 0.06%.">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-mobile-2026-12-23-v2.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-2026-12-23-v2.png">
+    <source media="(max-width: 600px)" type="image/webp" srcset="./assets/language-stats-onedark-mobile-2026-12-23-v2.webp">
+    <source type="image/webp" srcset="./assets/language-stats-onedark-2026-12-23-v2.webp">
+    <source media="(max-width: 600px)" srcset="./assets/language-stats-onedark-mobile-2026-12-23-v2.gif">
+    <img src="./assets/language-stats-onedark-2026-12-23-v2.gif" alt="62,636 lines of code across six repositories, 23 Dec 2026. Rust 57.40%, C++ 16.71%, Python 5.72%, CSS 4.70%, JavaScript 4.35%, Lua 3.38%, GLSL 2.22%, HTML 1.74%, QML 1.58%, Shell 0.84%, PowerShell 0.68%, HLSL 0.21%, C# 0.21%, C 0.19%, Batchfile 0.05%.">
   </picture>
 </p>
 
-<!-- Language shares use cloc 2.06 physical lines of code (excluding blank lines and comment-only lines), grouped by GitHub Linguist language, from the PovarDock, Ultimate-Desktop-Effects, dotfiles and portfolio default branches. -->
+<!-- Counted with cloc 2.06 on default branches, excluding blank lines and comment-only lines. -->
 
 ## Featured project
 
