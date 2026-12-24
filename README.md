@@ -9,12 +9,12 @@
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-mobile-2026-12-23-v2.png">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-2026-12-23-v2.png">
-    <source media="(max-width: 600px)" type="image/webp" srcset="./assets/language-stats-onedark-mobile-2026-12-23-v2.webp">
-    <source type="image/webp" srcset="./assets/language-stats-onedark-2026-12-23-v2.webp">
-    <source media="(max-width: 600px)" srcset="./assets/language-stats-onedark-mobile-2026-12-23-v2.gif">
-    <img src="./assets/language-stats-onedark-2026-12-23-v2.gif" alt="62,636 lines of code across six repositories, 23 Dec 2026. Rust 57.40%, C++ 16.71%, Python 5.72%, CSS 4.70%, JavaScript 4.35%, Lua 3.38%, GLSL 2.22%, HTML 1.74%, QML 1.58%, Shell 0.84%, PowerShell 0.68%, HLSL 0.21%, C# 0.21%, C 0.19%, Batchfile 0.05%.">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-mobile-2026-12-24.png">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/language-stats-onedark-2026-12-24.png">
+    <source media="(max-width: 600px)" type="image/webp" srcset="./assets/language-stats-onedark-mobile-2026-12-24.webp">
+    <source type="image/webp" srcset="./assets/language-stats-onedark-2026-12-24.webp">
+    <source media="(max-width: 600px)" srcset="./assets/language-stats-onedark-mobile-2026-12-24.gif">
+    <img src="./assets/language-stats-onedark-2026-12-24.gif" alt="63,798 lines of code across six repositories, 24 Dec 2026. Rust 56.36%, C++ 16.61%, Python 5.65%, CSS 4.62%, JavaScript 4.27%, Lua 3.32%, QML 3.06%, GLSL 2.18%, HTML 1.71%, Shell 0.91%, PowerShell 0.67%, HLSL 0.21%, C# 0.21%, C 0.19%, Batchfile 0.05%.">
   </picture>
 </p>
 
